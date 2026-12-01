@@ -1,0 +1,12 @@
+{
+  "name": "astra-dashboard",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.4",
+    "framer-motion": "11.11.17",
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
